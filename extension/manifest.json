@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Don't Post This",
+  "version": "4.1.0",
+  "description": "AI safety check before you post. Catches career, legal, and reputation risks. Nothing stored.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["ui.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "Don't Post This"
+  }
+}
